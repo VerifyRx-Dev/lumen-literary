@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Tiers | Lumen Literary</title>
+  <meta name="description" content="Explore all seven Lumen Literary book marketing and discoverability pillars across Basic, Standard, and Premium tiers with Deliverable Anatomy previews.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230B0F17' stroke='%23D4A853' stroke-width='2'/%3E%3Cpath d='M20 7L22.2 13.8L29 16L22.2 18.2L20 25L17.8 18.2L11 16L17.8 13.8L20 7Z' fill='%23D4A853'/%3E%3Cpath d='M9 27.5C13.2 25.8 17 26.5 20 29C23 26.5 26.8 25.8 31 27.5V32C26.8 30.3 23 31 20 33.5C17 31 13.2 30.3 9 32V27.5Z' fill='%23F3F4F6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Lumen Literary Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 40 40" fill="none">
+            <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+            <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+          </svg>
+        </span>
+        <span>Lumen Literary</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" class="active" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="lang-pill" aria-label="Select Language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select class="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="fr">FR</option>
+            <option value="es">ES</option>
+            <option value="de">DE</option>
+          </select>
+        </label>
+
+        <button type="button" class="brief-trigger open-brief-trigger" aria-label="Open Quote Brief">
+          <span data-i18n="nav_brief">Quote Brief</span>
+          <span class="brief-count">0</span>
+        </button>
+
+        <a href="checkout.html" class="btn btn-primary btn-sm header-desktop-cta" data-i18n="nav_request">Request Quote</a>
+
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;">Lumen Literary</span>
+        <button type="button" id="closeMobileDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto;">
+        <button type="button" class="btn btn-secondary btn-full open-brief-trigger">
+          <span data-i18n="nav_brief">Quote Brief</span> (<span class="brief-count">0</span>)
+        </button>
+        <a href="checkout.html" class="btn btn-primary btn-full" data-i18n="nav_request">Request Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="section" style="padding-bottom:48px;">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Service Architecture &amp; Scope Tiers</span>
+          <h1>Seven Discoverability Pillars Built for Lasting Reader Reach</h1>
+          <p>
+            Switch between Basic, Standard, and Premium tiers on any service below to compare deliverables and estimated turnarounds, inspect sample Deliverable Anatomy tables, and add selected pillars to your Quote Brief.
+          </p>
+        </div>
+
+        <div id="serviceFilterBar" class="reveal" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px;">
+          <button type="button" class="btn btn-primary btn-sm" data-filter="all">All 7 Services</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-filter="goodreads">Goodreads &amp; Listopia</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-filter="search">Amazon &amp; Pinterest SEO</button>
+          <button type="button" class="btn btn-secondary btn-sm" data-filter="community">Book Clubs, Email &amp; Social</button>
+        </div>
+
+        <div id="servicesCatalogGrid" class="services-grid reveal"></div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Methodology Contrast</span>
+          <h2>Strategic Positioning vs. Generic Link Promotion</h2>
+          <p>Toggle between both approaches below to see why search-aligned literary infrastructure outperforms short-lived social blasts.</p>
+        </div>
+
+        <div id="positioningToggleBar" class="comparison-toggle-bar reveal">
+          <button type="button" class="comparison-toggle-btn active" data-mode="strategic">Strategic Positioning (Lumen Literary)</button>
+          <button type="button" class="comparison-toggle-btn" data-mode="generic">Generic Mass-Blast Promotion</button>
+        </div>
+
+        <div id="positioningComparisonPanel" class="reveal"></div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Questions &amp; Clarity</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Clear answers on how custom quotes, multi-service bundles, and platform compliance work.</p>
+        </div>
+
+        <div class="reveal" style="display:flex;flex-direction:column;gap:14px;max-width:860px;">
+          <div class="faq-item open">
+            <button type="button" class="faq-question">
+              <span>Why are services priced via Custom Quote After Review instead of fixed checkout prices?</span>
+              <span style="color:var(--accent-primary);">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>A debut novella in pre-launch, an illustrated children's book, and a six-book fantasy backlist each require different research depth and competitive benchmarking. Reviewing your title first ensures you receive an accurate scope tailored to your actual catalog rather than paying for unnecessary filler.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Can I combine multiple services and tiers inside one Quote Brief?</span>
+              <span style="color:var(--accent-primary);">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. Many authors pair Goodreads Optimization with Amazon Book Page SEO, while illustrators frequently combine Pinterest Visual Discovery with Goodreads Shelf Optimization. Add up to 7 services in your Quote Brief drawer, and we will prepare a unified milestone timeline and bundled quote.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>Do you guarantee specific review counts or paid Listopia votes?</span>
+              <span style="color:var(--accent-primary);">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Never. Paid reviews and artificial voting violate Amazon and Goodreads terms of service and put author accounts at risk of suspension. Every strategy we deliver is built on authentic search positioning, metadata alignment, and organic reader mobilization.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question">
+              <span>In what format do I receive the finished deliverables?</span>
+              <span style="color:var(--accent-primary);">+</span>
+            </button>
+            <div class="faq-answer">
+              <p>All deliverables are packaged as clean, ready-to-implement editorial dossiers (PDF), copy-paste manuscript sheets (DOCX), and structured research directories (XLSX) so you can apply every update smoothly or hand them directly to your publishing assistant.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 40 40" fill="none">
+                <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+                <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+              </svg>
+            </span>
+            <span>Lumen Literary</span>
+          </a>
+          <p style="font-size:0.9rem;max-width:320px;" data-i18n="footer_tagline">
+            Editorial-grade book marketing, search positioning, and organic reader discovery for authors and illustrators globally.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Tiers</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About Studio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Core Pillars</h4>
+          <ul>
+            <li><a href="services.html">Goodreads Optimization</a></li>
+            <li><a href="services.html">Listopia Placement</a></li>
+            <li><a href="services.html">Amazon Category SEO</a></li>
+            <li><a href="services.html">Pinterest Visual SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Governance</h4>
+          <ul>
+            <li><a href="checkout.html">Request Custom Quote</a></li>
+            <li><a href="privacy.html">Privacy &amp; GDPR Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumen Literary. All rights reserved.</span>
+        <span>Custom Quote After Review &bull; Ethical Organic Book Discovery</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="briefDrawerBackdrop" class="brief-drawer-backdrop"></div>
+  <aside id="briefDrawer" class="brief-drawer" role="dialog" aria-modal="true" aria-label="Quote Brief Drawer">
+    <div class="brief-drawer-header" style="display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <h3 style="font-size:1.35rem;" data-i18n="drawer_title">Your Quote Brief</h3>
+        <span style="font-size:0.8rem;color:var(--text-secondary);">Select tiers &amp; request a tailored proposal</span>
+      </div>
+      <button type="button" id="closeBriefDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+    </div>
+    <div id="briefDrawerBody" class="brief-drawer-body"></div>
+    <div id="briefDrawerFooter" class="brief-drawer-footer"></div>
+  </aside>
+
+  <div id="anatomyModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Deliverable Anatomy Preview">
+    <div id="anatomyModalContent" class="modal-dialog"></div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/services.js"></script>
+</body>
+</html>

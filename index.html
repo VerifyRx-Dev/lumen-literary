@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lumen Literary | International Book Marketing &amp; Reader Discoverability</title>
+  <meta name="description" content="Strategic Goodreads positioning, Amazon category SEO, Pinterest visual discovery, and reader community architecture for authors and illustrators worldwide.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230B0F17' stroke='%23D4A853' stroke-width='2'/%3E%3Cpath d='M20 7L22.2 13.8L29 16L22.2 18.2L20 25L17.8 18.2L11 16L17.8 13.8L20 7Z' fill='%23D4A853'/%3E%3Cpath d='M9 27.5C13.2 25.8 17 26.5 20 29C23 26.5 26.8 25.8 31 27.5V32C26.8 30.3 23 31 20 33.5C17 31 13.2 30.3 9 32V27.5Z' fill='%23F3F4F6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Lumen Literary Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 40 40" fill="none">
+            <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+            <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+          </svg>
+        </span>
+        <span>Lumen Literary</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="active" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="lang-pill" aria-label="Select Language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select class="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="fr">FR</option>
+            <option value="es">ES</option>
+            <option value="de">DE</option>
+          </select>
+        </label>
+
+        <button type="button" class="brief-trigger open-brief-trigger" aria-label="Open Quote Brief">
+          <span data-i18n="nav_brief">Quote Brief</span>
+          <span class="brief-count">0</span>
+        </button>
+
+        <a href="checkout.html" class="btn btn-primary btn-sm header-desktop-cta" data-i18n="nav_request">Request Quote</a>
+
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;">Lumen Literary</span>
+        <button type="button" id="closeMobileDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto;">
+        <button type="button" class="btn btn-secondary btn-full open-brief-trigger">
+          <span data-i18n="nav_brief">Quote Brief</span> (<span class="brief-count">0</span>)
+        </button>
+        <a href="checkout.html" class="btn btn-primary btn-full" data-i18n="nav_request">Request Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="badge badge-gold" style="margin-bottom:18px;" data-i18n="hero_badge">International Book Discoverability Studio</span>
+          <h1 data-i18n="hero_title">Strategic Visibility for Books That Deserve to Be Found.</h1>
+          <p style="font-size:1.12rem;margin-top:20px;max-width:600px;" data-i18n="hero_desc">
+            Bespoke Goodreads positioning, Amazon category SEO, Pinterest visual discovery, and reader community architecture for authors and illustrators worldwide—tailored via custom quote after manuscript review.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary" data-i18n="hero_cta_primary">Explore Services &amp; Tiers</a>
+            <a href="how-it-works.html" class="btn btn-secondary" data-i18n="hero_cta_secondary">How Custom Quotes Work</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:22px;margin-top:34px;padding-top:24px;border-top:1px solid var(--border-subtle);font-size:0.86rem;color:var(--text-secondary);">
+            <span><strong style="color:var(--accent-primary);">7 Specialized Pillars</strong> across Goodreads, Amazon &amp; Pinterest</span>
+            <span><strong style="color:var(--accent-primary);">Zero Upfront Payment</strong> &bull; Custom Quote After Review</span>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;">
+            <span class="chapter-marker" style="margin-bottom:0;">Editorial Standard</span>
+            <span class="badge badge-sky">Global Reach</span>
+          </div>
+          <h2 style="font-size:1.65rem;margin-bottom:14px;">Built on Reader Psychology, Never Hollow Vanity Metrics.</h2>
+          <p style="font-size:0.95rem;margin-bottom:22px;">
+            Every title occupies a distinct shelf in the literary marketplace. Instead of generic mass-blast packages, we review your genre, publishing stage, and existing footprint before crafting a bespoke scope.
+          </p>
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <div style="padding:14px 16px;border-radius:var(--radius-sm);background:rgba(11,15,23,0.72);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.9rem;font-weight:600;color:var(--text-primary);">Basic Tier Turnaround</span>
+              <span class="badge badge-gold">5–7 business days</span>
+            </div>
+            <div style="padding:14px 16px;border-radius:var(--radius-sm);background:rgba(11,15,23,0.72);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.9rem;font-weight:600;color:var(--text-primary);">Standard Tier Turnaround</span>
+              <span class="badge badge-gold">7–10 business days</span>
+            </div>
+            <div style="padding:14px 16px;border-radius:var(--radius-sm);background:rgba(11,15,23,0.72);border:1px solid var(--border-subtle);display:flex;justify-content:space-between;align-items:center;">
+              <span style="font-size:0.9rem;font-weight:600;color:var(--text-primary);">Premium Tier Turnaround</span>
+              <span class="badge badge-gold">10–14 business days</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="chapter-marker">Chapter I &mdash; Creators We Serve</span>
+          <h2>Tailored for Both Storytellers &amp; Visual Artists</h2>
+          <p>Whether you write sweeping series, authoritative non-fiction, or illustrated editions, discoverability requires aligning your creative craft with how readers search.</p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="glass-card">
+            <span class="badge badge-gold" style="margin-bottom:14px;">For Fiction &amp; Non-Fiction Authors</span>
+            <h3 style="margin-bottom:12px;">Turn Quiet Releases Into Searchable Backlist Assets</h3>
+            <p style="margin-bottom:18px;">
+              From consolidating Goodreads editions and targeting high-intent Listopia lists to engineering backend Amazon KDP keywords and reader email funnels, we structure every touchpoint around genre expectations.
+            </p>
+            <ul class="deliverable-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Pre-launch ARC positioning, series shelf linking, and retail HTML blurbs</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Turn-key book club discussion guides and vetted club outreach lists</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Compliant, rule-aware participation in Reddit, Quora, and literary threads</span>
+              </li>
+            </ul>
+            <a href="services.html" class="btn btn-outline-gold btn-sm">Explore Author Services</a>
+          </article>
+
+          <article class="glass-card">
+            <span class="badge badge-sky" style="margin-bottom:14px;">For Book Illustrators &amp; Graphic Creators</span>
+            <h3 style="margin-bottom:12px;">Transform Visual Worlds Into Evergreen Discovery</h3>
+            <p style="margin-bottom:18px;">
+              Illustrated books, cover portfolios, and graphic narratives thrive on visual search engines and collector shelves. We build search-indexed Pinterest boards and Goodreads showcase metadata that keep your artwork circulating.
+            </p>
+            <ul class="deliverable-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Pinterest SEO board taxonomy and visual pin copy for art &amp; spreads</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Goodreads illustrator credit linking and illustrated-edition Listopia targets</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Collector newsletter onboarding and visual process thread frameworks</span>
+              </li>
+            </ul>
+            <a href="services.html" class="btn btn-outline-gold btn-sm">Explore Illustrator Services</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Chapter II &mdash; Interactive Diagnostic</span>
+          <h2>3-Question Visibility Matcher</h2>
+          <p>Select your creative role, current publishing stage, and primary goal to surface the three highest-impact deliverables for your title.</p>
+        </div>
+
+        <div id="visibilityMatcher" class="matcher-box reveal">
+          <div class="matcher-steps">
+            <div>
+              <div style="font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-primary);">01. Your Creative Role</div>
+              <div class="matcher-option-group">
+                <button type="button" class="matcher-chip selected" data-group="role" data-value="fiction">Fiction Author</button>
+                <button type="button" class="matcher-chip" data-group="role" data-value="nonfiction">Non-Fiction / Memoir Author</button>
+                <button type="button" class="matcher-chip" data-group="role" data-value="illustrator">Book Illustrator / Visual Creator</button>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-primary);">02. Publishing Stage</div>
+              <div class="matcher-option-group">
+                <button type="button" class="matcher-chip" data-group="stage" data-value="prelaunch">Pre-Launch / Upcoming Release</button>
+                <button type="button" class="matcher-chip selected" data-group="stage" data-value="published">Newly Published (0–6 Months)</button>
+                <button type="button" class="matcher-chip" data-group="stage" data-value="backlist">Backlist Revival / Evergreen Growth</button>
+              </div>
+            </div>
+
+            <div>
+              <div style="font-size:0.8rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-primary);">03. Primary Discovery Goal</div>
+              <div class="matcher-option-group">
+                <button type="button" class="matcher-chip selected" data-group="goal" data-value="trust">Build Goodreads Trust &amp; List Proof</button>
+                <button type="button" class="matcher-chip" data-group="goal" data-value="search">Rank in Amazon &amp; Pinterest Search</button>
+                <button type="button" class="matcher-chip" data-group="goal" data-value="community">Spark Book Clubs &amp; Reader Buzz</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="matcherResultPanel" class="matcher-result-panel"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Chapter III &mdash; Reader Journey Architecture</span>
+          <h2>Explore the 3-Stage Reader Discovery Funnel</h2>
+          <p>Select each stage below to inspect how readers move from initial visual discovery to social proof validation and retail conversion.</p>
+        </div>
+
+        <div id="funnelTabs" class="funnel-tabs reveal">
+          <button type="button" class="funnel-tab active" data-stage="discovery">
+            <span class="funnel-stage-num">STAGE 01</span>
+            <strong style="font-size:1.1rem;color:var(--text-primary);display:block;margin-bottom:4px;">Discovery &amp; First Impression</strong>
+            <span style="font-size:0.86rem;color:var(--text-secondary);">Visual hooks, aesthetics &amp; Q&amp;A search threads</span>
+          </button>
+
+          <button type="button" class="funnel-tab" data-stage="validation">
+            <span class="funnel-stage-num">STAGE 02</span>
+            <strong style="font-size:1.1rem;color:var(--text-primary);display:block;margin-bottom:4px;">Validation &amp; Reader Trust</strong>
+            <span style="font-size:0.86rem;color:var(--text-secondary);">Goodreads shelves, metadata &amp; Listopia proof</span>
+          </button>
+
+          <button type="button" class="funnel-tab" data-stage="conversion">
+            <span class="funnel-stage-num">STAGE 03</span>
+            <strong style="font-size:1.1rem;color:var(--text-primary);display:block;margin-bottom:4px;">Conversion &amp; Word-of-Mouth</strong>
+            <span style="font-size:0.86rem;color:var(--text-secondary);">Amazon SEO, reader emails &amp; book club kits</span>
+          </button>
+        </div>
+
+        <div id="funnelContent" class="reveal"></div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section">
+      <div class="container">
+        <div class="glass-card reveal" style="padding:44px;border-color:var(--border-accent);text-align:center;">
+          <span class="chapter-marker" style="justify-content:center;">Chapter IV &mdash; Next Step</span>
+          <h2 style="max-width:720px;margin:0 auto 16px;">Ready to Build a Tailored Visibility Scope for Your Book?</h2>
+          <p style="max-width:620px;margin:0 auto 28px;font-size:1.05rem;">
+            Compare all seven services across Basic, Standard, and Premium tiers, inspect sample deliverables, and submit your brief for a personalized quote—with zero obligation or upfront checkout fee.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;">
+            <a href="services.html" class="btn btn-primary">Browse All 7 Services</a>
+            <a href="checkout.html" class="btn btn-secondary">Submit a Custom Quote Brief</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 40 40" fill="none">
+                <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+                <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+              </svg>
+            </span>
+            <span>Lumen Literary</span>
+          </a>
+          <p style="font-size:0.9rem;max-width:320px;" data-i18n="footer_tagline">
+            Editorial-grade book marketing, search positioning, and organic reader discovery for authors and illustrators globally.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Tiers</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About Studio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Core Pillars</h4>
+          <ul>
+            <li><a href="services.html">Goodreads Optimization</a></li>
+            <li><a href="services.html">Listopia Placement</a></li>
+            <li><a href="services.html">Amazon Category SEO</a></li>
+            <li><a href="services.html">Pinterest Visual SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Governance</h4>
+          <ul>
+            <li><a href="checkout.html">Request Custom Quote</a></li>
+            <li><a href="privacy.html">Privacy &amp; GDPR Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumen Literary. All rights reserved.</span>
+        <span>Custom Quote After Review &bull; Ethical Organic Book Discovery</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="briefDrawerBackdrop" class="brief-drawer-backdrop"></div>
+  <aside id="briefDrawer" class="brief-drawer" role="dialog" aria-modal="true" aria-label="Quote Brief Drawer">
+    <div class="brief-drawer-header" style="display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <h3 style="font-size:1.35rem;" data-i18n="drawer_title">Your Quote Brief</h3>
+        <span style="font-size:0.8rem;color:var(--text-secondary);">Select tiers &amp; request a tailored proposal</span>
+      </div>
+      <button type="button" id="closeBriefDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+    </div>
+    <div id="briefDrawerBody" class="brief-drawer-body"></div>
+    <div id="briefDrawerFooter" class="brief-drawer-footer"></div>
+  </aside>
+
+  <div id="anatomyModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Deliverable Anatomy Preview">
+    <div id="anatomyModalContent" class="modal-dialog"></div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

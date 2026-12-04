@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Custom Quote | Lumen Literary</title>
+  <meta name="description" content="Submit your book details and selected discoverability services to receive a custom quote after review from Lumen Literary.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230B0F17' stroke='%23D4A853' stroke-width='2'/%3E%3Cpath d='M20 7L22.2 13.8L29 16L22.2 18.2L20 25L17.8 18.2L11 16L17.8 13.8L20 7Z' fill='%23D4A853'/%3E%3Cpath d='M9 27.5C13.2 25.8 17 26.5 20 29C23 26.5 26.8 25.8 31 27.5V32C26.8 30.3 23 31 20 33.5C17 31 13.2 30.3 9 32V27.5Z' fill='%23F3F4F6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Lumen Literary Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 40 40" fill="none">
+            <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+            <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+          </svg>
+        </span>
+        <span>Lumen Literary</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="lang-pill" aria-label="Select Language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select class="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="fr">FR</option>
+            <option value="es">ES</option>
+            <option value="de">DE</option>
+          </select>
+        </label>
+
+        <button type="button" class="brief-trigger open-brief-trigger" aria-label="Open Quote Brief">
+          <span data-i18n="nav_brief">Quote Brief</span>
+          <span class="brief-count">0</span>
+        </button>
+
+        <a href="checkout.html" class="btn btn-primary btn-sm header-desktop-cta" data-i18n="nav_request">Request Quote</a>
+
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;">Lumen Literary</span>
+        <button type="button" id="closeMobileDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto;">
+        <button type="button" class="btn btn-secondary btn-full open-brief-trigger">
+          <span data-i18n="nav_brief">Quote Brief</span> (<span class="brief-count">0</span>)
+        </button>
+        <a href="checkout.html" class="btn btn-primary btn-full" data-i18n="nav_request">Request Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="chapter-marker">Custom Quote Submission</span>
+          <h1>Submit Your Book &amp; Discoverability Brief</h1>
+          <p>
+            No payment is collected on this page. Once you submit your brief, our editorial strategy team reviews your book details and delivers a customized written quote within 1–2 business days.
+          </p>
+        </div>
+
+        <div id="checkoutMainSection" class="checkout-layout">
+          <div class="glass-card" style="padding:34px;">
+            <div class="readiness-bar" aria-label="Brief Readiness Progress">
+              <span id="stepServices" class="readiness-step">1. Services Selected</span>
+              <span id="stepContact" class="readiness-step">2. Contact Details</span>
+              <span id="stepBook" class="readiness-step">3. Book Metadata</span>
+              <span id="stepReady" class="readiness-step">4. Ready to Send</span>
+            </div>
+
+            <div id="checkoutAlert" style="display:none;" role="alert"></div>
+
+            <form id="quoteRequestForm" novalidate style="display:flex;flex-direction:column;gap:20px;">
+              <input type="text" id="websiteTrap" name="website" class="sr-only-trap" tabindex="-1" autocomplete="off">
+
+              <div class="grid-2" style="gap:18px;">
+                <div class="form-group">
+                  <label for="clientName" class="form-label">Your Name or Pen Name *</label>
+                  <input type="text" id="clientName" class="form-control" maxlength="100" placeholder="e.g., Elena Vance" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="clientEmail" class="form-label">Email Address for Quote *</label>
+                  <input type="email" id="clientEmail" class="form-control" maxlength="150" placeholder="you@example.com" required>
+                </div>
+              </div>
+
+              <div class="grid-2" style="gap:18px;">
+                <div class="form-group">
+                  <label for="creatorRole" class="form-label">Creative Role</label>
+                  <select id="creatorRole" class="form-control">
+                    <option value="Fiction Author">Fiction Author</option>
+                    <option value="Non-Fiction / Memoir Author">Non-Fiction / Memoir Author</option>
+                    <option value="Book Illustrator / Visual Creator">Book Illustrator / Visual Creator</option>
+                    <option value="Boutique Press / Imprint">Boutique Press / Imprint</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="bookStatus" class="form-label">Publishing Stage</label>
+                  <select id="bookStatus" class="form-control">
+                    <option value="Pre-Launch / Upcoming Release">Pre-Launch / Upcoming Release</option>
+                    <option value="Newly Published (0–6 Months)" selected>Newly Published (0–6 Months)</option>
+                    <option value="Backlist Title (6+ Months)">Backlist Title (6+ Months)</option>
+                    <option value="Series / Multi-Title Catalog">Series / Multi-Title Catalog</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid-2" style="gap:18px;">
+                <div class="form-group">
+                  <label for="bookTitle" class="form-label">Book Title or Portfolio Name *</label>
+                  <input type="text" id="bookTitle" class="form-control" maxlength="200" placeholder="e.g., The Clockwork Observatory" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="genre" class="form-label">Primary Genre &amp; Target Audience *</label>
+                  <input type="text" id="genre" class="form-control" maxlength="150" placeholder="e.g., Cozy Historical Mystery / Adult Fiction" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="bookUrl" class="form-label">Amazon, Goodreads, or Portfolio Link (Optional)</label>
+                <input type="url" id="bookUrl" class="form-control" placeholder="https://www.goodreads.com/book/show/...">
+                <span class="form-help">If your book is still pre-launch, leave blank or share your author website.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="projectNotes" class="form-label">Discovery Goals &amp; Comparable Titles (Optional)</label>
+                <div class="prompt-chips" aria-label="Quick Goal Prompts">
+                  <button type="button" class="prompt-chip" data-prompt="Strengthen Goodreads shelf metadata and ethical Listopia placement">Goodreads &amp; Listopia</button>
+                  <button type="button" class="prompt-chip" data-prompt="Optimize Amazon KDP backend keywords, categories, and retail blurb">Amazon KDP SEO</button>
+                  <button type="button" class="prompt-chip" data-prompt="Build evergreen Pinterest boards for book aesthetics and character art">Pinterest Visual Discovery</button>
+                  <button type="button" class="prompt-chip" data-prompt="Create a book club discussion kit and outreach list">Book Club Kit</button>
+                  <button type="button" class="prompt-chip" data-prompt="Set up an automated welcome email sequence for new readers">Reader Newsletter Funnel</button>
+                </div>
+                <textarea id="projectNotes" class="form-control" rows="4" placeholder="Click any quick prompt above or describe your launch timeline, comparable books, and specific visibility goals..."></textarea>
+              </div>
+
+              <label style="display:flex;align-items:flex-start;gap:10px;font-size:0.86rem;color:var(--text-secondary);cursor:pointer;">
+                <input type="checkbox" id="gdprConsent" style="margin-top:4px;accent-color:var(--accent-primary);" required>
+                <span>
+                  I consent to Lumen Literary storing and reviewing these details to prepare my custom quote in accordance with the <a href="privacy.html" style="color:var(--accent-primary);text-decoration:underline;">Privacy &amp; GDPR Policy</a> and <a href="terms.html" style="color:var(--accent-primary);text-decoration:underline;">Terms of Service</a>.
+                </span>
+              </label>
+
+              <button type="submit" id="submitQuoteBtn" class="btn btn-primary btn-full">Submit Custom Quote Brief</button>
+            </form>
+          </div>
+
+          <aside class="glass-card" style="padding:30px;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px;">
+              <h3 style="font-size:1.4rem;margin:0;">Selected Scope</h3>
+              <span id="checkoutScopeCount" class="badge badge-gold">0 / 7 Selected</span>
+            </div>
+
+            <div style="display:flex;gap:8px;margin-bottom:18px;">
+              <select id="quickAddServiceSelect" class="form-control" style="font-size:0.84rem;padding:9px 12px;"></select>
+              <button type="button" id="quickAddServiceBtn" class="btn btn-secondary btn-sm">Add</button>
+            </div>
+
+            <div id="checkoutItemsContainer"></div>
+
+            <div style="padding:14px 16px;border-radius:var(--radius-sm);background:var(--accent-muted);border:1px solid var(--border-accent);margin-top:14px;margin-bottom:18px;font-size:0.86rem;color:var(--text-primary);">
+              <strong>Pricing Model:</strong> Custom Quote After Review &bull; Zero upfront charge.
+            </div>
+
+            <div id="deliveryRoadmapContainer"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 40 40" fill="none">
+                <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+                <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+              </svg>
+            </span>
+            <span>Lumen Literary</span>
+          </a>
+          <p style="font-size:0.9rem;max-width:320px;" data-i18n="footer_tagline">
+            Editorial-grade book marketing, search positioning, and organic reader discovery for authors and illustrators globally.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Tiers</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About Studio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Core Pillars</h4>
+          <ul>
+            <li><a href="services.html">Goodreads Optimization</a></li>
+            <li><a href="services.html">Listopia Placement</a></li>
+            <li><a href="services.html">Amazon Category SEO</a></li>
+            <li><a href="services.html">Pinterest Visual SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Governance</h4>
+          <ul>
+            <li><a href="checkout.html">Request Custom Quote</a></li>
+            <li><a href="privacy.html">Privacy &amp; GDPR Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumen Literary. All rights reserved.</span>
+        <span>Custom Quote After Review &bull; Ethical Organic Book Discovery</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="briefDrawerBackdrop" class="brief-drawer-backdrop"></div>
+  <aside id="briefDrawer" class="brief-drawer" role="dialog" aria-modal="true" aria-label="Quote Brief Drawer">
+    <div class="brief-drawer-header" style="display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <h3 style="font-size:1.35rem;" data-i18n="drawer_title">Your Quote Brief</h3>
+        <span style="font-size:0.8rem;color:var(--text-secondary);">Select tiers &amp; request a tailored proposal</span>
+      </div>
+      <button type="button" id="closeBriefDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+    </div>
+    <div id="briefDrawerBody" class="brief-drawer-body"></div>
+    <div id="briefDrawerFooter" class="brief-drawer-footer"></div>
+  </aside>
+
+  <div id="anatomyModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Deliverable Anatomy Preview">
+    <div id="anatomyModalContent" class="modal-dialog"></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/checkout.js"></script>
+</body>
+</html>

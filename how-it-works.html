@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How It Works | Lumen Literary</title>
+  <meta name="description" content="Learn how Lumen Literary's custom quote review process, tier timelines, and ethical book discoverability execution work from brief to delivery.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%230B0F17' stroke='%23D4A853' stroke-width='2'/%3E%3Cpath d='M20 7L22.2 13.8L29 16L22.2 18.2L20 25L17.8 18.2L11 16L17.8 13.8L20 7Z' fill='%23D4A853'/%3E%3Cpath d='M9 27.5C13.2 25.8 17 26.5 20 29C23 26.5 26.8 25.8 31 27.5V32C26.8 30.3 23 31 20 33.5C17 31 13.2 30.3 9 32V27.5Z' fill='%23F3F4F6'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Lumen Literary Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 40 40" fill="none">
+            <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+            <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+          </svg>
+        </span>
+        <span>Lumen Literary</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" class="active" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <label class="lang-pill" aria-label="Select Language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <select class="lang-select" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="fr">FR</option>
+            <option value="es">ES</option>
+            <option value="de">DE</option>
+          </select>
+        </label>
+
+        <button type="button" class="brief-trigger open-brief-trigger" aria-label="Open Quote Brief">
+          <span data-i18n="nav_brief">Quote Brief</span>
+          <span class="brief-count">0</span>
+        </button>
+
+        <a href="checkout.html" class="btn btn-primary btn-sm header-desktop-cta" data-i18n="nav_request">Request Quote</a>
+
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Menu">
+    <div class="mobile-drawer-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-family:var(--font-serif);font-size:1.35rem;font-weight:700;">Lumen Literary</span>
+        <button type="button" id="closeMobileDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="index.html" data-i18n="nav_home">Home</a>
+        <a href="services.html" data-i18n="nav_services">Services</a>
+        <a href="how-it-works.html" data-i18n="nav_how">How It Works</a>
+        <a href="about.html" data-i18n="nav_about">About</a>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto;">
+        <button type="button" class="btn btn-secondary btn-full open-brief-trigger">
+          <span data-i18n="nav_brief">Quote Brief</span> (<span class="brief-count">0</span>)
+        </button>
+        <a href="checkout.html" class="btn btn-primary btn-full" data-i18n="nav_request">Request Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Editorial Workflow</span>
+          <h1>From Quote Brief to Finished Discoverability Blueprint</h1>
+          <p>
+            Every engagement follows a transparent, four-stage editorial workflow designed to protect your creative voice, respect platform rules, and deliver actionable assets on a clear schedule.
+          </p>
+        </div>
+
+        <div class="grid-2 reveal">
+          <article class="glass-card">
+            <span class="badge badge-gold" style="margin-bottom:12px;">Phase 01</span>
+            <h3 style="margin-bottom:10px;">Assemble Your Quote Brief</h3>
+            <p>
+              Select up to seven services across Basic, Standard, or Premium tiers in your Quote Brief drawer. Share your book title, genre, publishing stage, and optional retail or Goodreads link—with zero payment collected at submission.
+            </p>
+          </article>
+
+          <article class="glass-card">
+            <span class="badge badge-gold" style="margin-bottom:12px;">Phase 02</span>
+            <h3 style="margin-bottom:10px;">Manual Title &amp; Footprint Audit</h3>
+            <p>
+              Our editorial strategy desk inspects your existing Goodreads presence, Amazon category landscape, visual assets, and comparable titles to confirm that every selected service matches your book's stage.
+            </p>
+          </article>
+
+          <article class="glass-card">
+            <span class="badge badge-gold" style="margin-bottom:12px;">Phase 03</span>
+            <h3 style="margin-bottom:10px;">Tailored Proposal &amp; Milestone Schedule</h3>
+            <p>
+              Within 1–2 business days, you receive a custom written quote detailing exact deliverable scope, confirmed turnaround dates, and optional scope adjustments before you decide to proceed.
+            </p>
+          </article>
+
+          <article class="glass-card">
+            <span class="badge badge-gold" style="margin-bottom:12px;">Phase 04</span>
+            <h3 style="margin-bottom:10px;">Research, Copywriting &amp; Handover</h3>
+            <p>
+              Once approved, we compile your custom keyword matrices, Listopia directories, reading guides, or email sequences into ready-to-deploy PDF, DOCX, and XLSX packages with walkthrough notes.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="chapter-marker">Scope Architecture</span>
+          <h2>Comparing Basic, Standard &amp; Premium Tiers</h2>
+          <p>Each of our seven pillars scales cleanly across three depth levels depending on your catalog size and launch ambitions.</p>
+        </div>
+
+        <div class="grid-3 reveal">
+          <article class="glass-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="margin:0;">Basic Tier</h3>
+              <span class="badge badge-sky">5–7 business days</span>
+            </div>
+            <p style="font-size:0.92rem;margin-bottom:16px;">Focused foundational audit and core copy assets for a single flagship title or debut release.</p>
+            <ul class="deliverable-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Primary single-title metadata, bio, or keyword setup</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Essential starter directories (12–15 vetted targets)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Clean copy-paste templates ready for immediate use</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="glass-card" style="border-color:var(--border-accent);">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="margin:0;">Standard Tier</h3>
+              <span class="badge badge-gold">7–10 business days</span>
+            </div>
+            <p style="font-size:0.92rem;margin-bottom:16px;">Comprehensive multi-angle strategy with competitor benchmarks, expanded directories, and campaign sequences.</p>
+            <ul class="deliverable-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Multi-format or up to 3-title series alignment</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Expanded directories (25–30 curated lists, clubs, or pins)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>60-day implementation calendar and competitor benchmark</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="glass-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+              <h3 style="margin:0;">Premium Tier</h3>
+              <span class="badge badge-sky">10–14 business days</span>
+            </div>
+            <p style="font-size:0.92rem;margin-bottom:16px;">Full-catalog architecture, international marketplace notes, and post-launch optimization review.</p>
+            <ul class="deliverable-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Full catalog coverage (up to 6 titles or illustrated portfolios)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Deep research packs (40–50 targets + A+ / launch scripts)</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>30-day post-update audit and priority revision pass</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hairline-divider">
+
+    <section class="section">
+      <div class="container">
+        <div class="glass-card reveal" style="padding:38px;border-color:var(--border-accent);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;">
+          <div style="max-width:640px;">
+            <span class="badge badge-success" style="margin-bottom:12px;">Platform Integrity Guarantee</span>
+            <h2 style="font-size:2rem;margin-bottom:10px;">100% Organic &amp; Policy-Compliant Execution</h2>
+            <p>
+              We never use automated voting scripts, paid review farms, or deceptive scraping. Every keyword matrix, Listopia roadmap, and community thread framework is researched manually to protect your long-term author reputation.
+            </p>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <a href="services.html" class="btn btn-primary">Explore All 7 Services</a>
+            <a href="checkout.html" class="btn btn-secondary">Start Your Quote Brief</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo" style="margin-bottom:14px;">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 40 40" fill="none">
+                <path d="M20 6L22.3 13.7L30 16L22.3 18.3L20 26L17.7 18.3L10 16L17.7 13.7L20 6Z" fill="#D4A853"/>
+                <path d="M8.5 27.5C13 25.7 17 26.5 20 29.2C23 26.5 27 25.7 31.5 27.5V32.5C27 30.7 23 31.5 20 34.2C17 31.5 13 30.7 8.5 32.5V27.5Z" fill="#F3F4F6"/>
+              </svg>
+            </span>
+            <span>Lumen Literary</span>
+          </a>
+          <p style="font-size:0.9rem;max-width:320px;" data-i18n="footer_tagline">
+            Editorial-grade book marketing, search positioning, and organic reader discovery for authors and illustrators globally.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services &amp; Tiers</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About Studio</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Core Pillars</h4>
+          <ul>
+            <li><a href="services.html">Goodreads Optimization</a></li>
+            <li><a href="services.html">Listopia Placement</a></li>
+            <li><a href="services.html">Amazon Category SEO</a></li>
+            <li><a href="services.html">Pinterest Visual SEO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Client Governance</h4>
+          <ul>
+            <li><a href="checkout.html">Request Custom Quote</a></li>
+            <li><a href="privacy.html">Privacy &amp; GDPR Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Lumen Literary. All rights reserved.</span>
+        <span>Custom Quote After Review &bull; Ethical Organic Book Discovery</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="briefDrawerBackdrop" class="brief-drawer-backdrop"></div>
+  <aside id="briefDrawer" class="brief-drawer" role="dialog" aria-modal="true" aria-label="Quote Brief Drawer">
+    <div class="brief-drawer-header" style="display:flex;justify-content:space-between;align-items:center;">
+      <div>
+        <h3 style="font-size:1.35rem;" data-i18n="drawer_title">Your Quote Brief</h3>
+        <span style="font-size:0.8rem;color:var(--text-secondary);">Select tiers &amp; request a tailored proposal</span>
+      </div>
+      <button type="button" id="closeBriefDrawerBtn" class="btn btn-secondary btn-sm">Close</button>
+    </div>
+    <div id="briefDrawerBody" class="brief-drawer-body"></div>
+    <div id="briefDrawerFooter" class="brief-drawer-footer"></div>
+  </aside>
+
+  <div id="anatomyModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Deliverable Anatomy Preview">
+    <div id="anatomyModalContent" class="modal-dialog"></div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

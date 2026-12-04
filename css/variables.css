@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg-primary: #0B0F17;
+  --bg-secondary: #121826;
+  --bg-elevated: #172033;
+  --surface-glass: rgba(22, 30, 46, 0.72);
+  --surface-glass-strong: rgba(15, 21, 34, 0.92);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-accent: rgba(212, 168, 83, 0.35);
+  --accent-primary: #D4A853;
+  --accent-hover: #E5BC6B;
+  --accent-muted: rgba(212, 168, 83, 0.14);
+  --accent-secondary: #38BDF8;
+  --accent-secondary-muted: rgba(56, 189, 248, 0.14);
+  --text-primary: #F3F4F6;
+  --text-secondary: #9CA3AF;
+  --text-muted: #6B7280;
+  --text-inverse: #0B0F17;
+  --status-success: #34D399;
+  --status-success-bg: rgba(52, 211, 153, 0.14);
+  --status-warning: #FBBF24;
+  --status-warning-bg: rgba(251, 191, 36, 0.14);
+  --status-danger: #F87171;
+  --status-danger-bg: rgba(248, 113, 113, 0.14);
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --container-max: 1180px;
+  --header-height: 76px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --shadow-card: 0 18px 42px rgba(0, 0, 0, 0.36);
+  --shadow-glow: 0 0 28px rgba(212, 168, 83, 0.16);
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
